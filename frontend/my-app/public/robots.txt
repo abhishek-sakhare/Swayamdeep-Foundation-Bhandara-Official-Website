@@ -1,3 +1,4 @@
 # https://www.robotstxt.org/robotstxt.html
 User-agent: *
 Disallow:
+Sitemap: https://swayamdeep-foundation-bhandara-offi.vercel.app/sitemap.xml
